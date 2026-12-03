@@ -39,13 +39,13 @@
     "@studiometa/prettier-config": "4.4.0",
     "@studiometa/stylelint-config": "4.1.1",
     "bun": "1.4.5",
-    "stylelint": "17.16.0"
+    "stylelint": "18.1.0"
   },
   "dependencies": {
     "jest-diff": "^30.3.0",
     "yaml": "^2.8.3"
   },
   "peerDependencies": {
-    "stylelint": "^16.0 || ^17.0"
+    "stylelint": "^16.0 || ^17.0 || ^18.0"
   }
 }
