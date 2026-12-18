@@ -39,7 +39,7 @@
     "@studiometa/prettier-config": "4.4.0",
     "@studiometa/stylelint-config": "4.1.1",
     "bun": "1.4.5",
-    "stylelint": "18.1.0"
+    "stylelint": "18.2.0"
   },
   "dependencies": {
     "jest-diff": "^30.3.0",
